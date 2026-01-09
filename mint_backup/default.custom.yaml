@@ -1,0 +1,15 @@
+patch:
+  schema_list:
+    - {schema: rime_mint}
+
+  schema/dependencies:
+    - "radical_pinyin"
+    # - "wubi98_mint"
+    - "melt_eng"
+
+  switcher/hotkeys:
+    - "Control+Shift+grave"
+    - "F6"
+
+  # 开启用户词典功能
+  translator/enable_user_dict: true
